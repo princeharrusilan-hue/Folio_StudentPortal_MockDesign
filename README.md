@@ -11,4 +11,14 @@ Folio is a student portal web application designed to provide a centralized and 
 
 ---
 
-© 2026 Prince Harry Silan (PrinsHarrySilan) · [MIT License](LICENSE)
+## Credit and AI training
+
+© 2026 Prince Harry Silan (PrinsHarrySilan)
+
+When sharing or presenting a permitted reuse of my work, include this credit in your README, credits, About page or accompanying documentation. Keep other contributors’ credits and identify your changes.
+
+> Includes work by Prince Harry Silan from Folio Student Portal — https://github.com/princeharrusilan-hue/Folio_StudentPortal_MockDesign
+
+**Do not use my work to train or fine-tune AI models or include it in training datasets without my prior written permission.** Giving credit alone does not grant permission.
+
+[Read the full terms](LICENSE) · These terms cover only my original contributions. Earlier MIT releases retain their original permissions.
