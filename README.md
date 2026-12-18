@@ -8,3 +8,7 @@ Folio is a student portal web application designed to provide a centralized and 
 ## Website flow
 
 ![Folio student portal showing the paths from Home to Subjects, Grades, Schedule, Profile, About, and Contact](PRACTICAL_SHORTEXPLANATION.webp)
+
+---
+
+© 2026 Prince Harry Silan (PrinsHarrySilan) · [MIT License](LICENSE)
